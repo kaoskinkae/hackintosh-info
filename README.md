@@ -4,6 +4,10 @@ A customizable script for collecting macOS and hardware details in one report, i
 
 ![Screenshot](https://github.com/user-attachments/assets/59937b06-4392-41f6-ab17-77e886ea61df)
 
+## Get the script
+
+Open [hack-info-kaoskinkae.command.zip (1.2)](https://github.com/kaoskinkae/hackintosh-info/releases/tag/1.2) and extract the command file. Review it in a text editor before running it. Version 1.2 adds bootloader information for Clover and OpenCore. Check the output for personal identifiers before sharing it.
+
 ## Reading the report
 
 | Section | Fields |

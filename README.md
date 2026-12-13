@@ -30,3 +30,5 @@ The audio codec was the hardest part to identify. If macOS omits the chip name, 
 I used Xcode and ChatGPT to develop the script. You can extend the report with more fields or color formatting. Please retain the original credits when sharing your modifications.
 
 [Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#hackintosh-info) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)

@@ -1,5 +1,9 @@
 # Hackintosh system report
 
+> **Original work and credits**
+>
+> **Kaoskinkae** created the report script for **Hackintosh España**. Version 1.2 explicitly credits **breuhan and Acidanthera** for VDA Decoder and thanks the community for its contributions. The report format was inspired by **About This Hack** and **neofetch**.
+
 A customizable script for collecting macOS and hardware details in one report, inspired by **About This Hack** and **neofetch**.
 
 ![Screenshot](https://github.com/user-attachments/assets/59937b06-4392-41f6-ab17-77e886ea61df)
@@ -24,3 +28,5 @@ The audio codec was the hardest part to identify. If macOS omits the chip name, 
 ## Customization
 
 I used Xcode and ChatGPT to develop the script. You can extend the report with more fields or color formatting. Please retain the original credits when sharing your modifications.
+
+[Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#hackintosh-info) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
